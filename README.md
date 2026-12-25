@@ -8,7 +8,7 @@
 
 A file manager, high-level access without root, and an optimizer for your Android phone.
 
-[Download](https://github.com/Chief-Ozif/Tribrid/releases/latest) · [Report a problem](https://github.com/Chief-Ozif/Tribrid/issues) · [Buy me a coffee](https://ko-fi.com/goodstuffstudios)
+[Download](https://github.com/goodstuffstudios/Tribrid/releases/latest) · [Report a problem](https://github.com/goodstuffstudios/Tribrid/issues) · [Buy me a coffee](https://ko-fi.com/goodstuffstudios)
 
 </div>
 
@@ -45,7 +45,7 @@ A file manager, high-level access without root, and an optimizer for your Androi
 
 ## Install
 
-1. Download the APK from [Releases](https://github.com/Chief-Ozif/Tribrid/releases/latest) and open it. Made for Android 7 and newer, tested on Android 9 and 15. On Samsung phones, Auto Blocker may have to be off.
+1. Download the APK from [Releases](https://github.com/goodstuffstudios/Tribrid/releases/latest) and open it. Made for Android 7 and newer, tested on Android 9 and 15. On Samsung phones, Auto Blocker may have to be off.
 2. [Start the service](#start-the-service).
 3. Open **Reliability** and tap **Fix what's possible**.
 

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="translation_url" translatable="false">https://crowdin.com/project/shizuku</string>
-    <string name="help_url" translatable="false">https://github.com/Chief-Ozif/Tribrid#readme</string>
-    <string name="automation_apps_url" translatable="false">https://github.com/Chief-Ozif/Tribrid#automation</string>
+    <string name="help_url" translatable="false">https://github.com/goodstuffstudios/Tribrid#readme</string>
+    <string name="automation_apps_url" translatable="false">https://github.com/goodstuffstudios/Tribrid#automation</string>
 </resources>

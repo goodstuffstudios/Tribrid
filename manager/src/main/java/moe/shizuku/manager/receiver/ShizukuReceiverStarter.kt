@@ -140,7 +140,7 @@ object ShizukuReceiverStarter {
         val nm = context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
         nm.createNotificationChannel(channel)
 
-        val webpageIntent = Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/Chief-Ozif/Tribrid#if-something-doesnt-work"))
+        val webpageIntent = Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/goodstuffstudios/Tribrid#if-something-doesnt-work"))
         val pendingWebpageIntent = PendingIntent.getActivity(
             context, 0, webpageIntent, PendingIntent.FLAG_IMMUTABLE
         )

@@ -14,13 +14,13 @@ public class Helps {
     public static final MultiLocaleEntity ADB_PERMISSION = new MultiLocaleEntity();
 
     static {
-        ADB.put("zh-CN", "https://github.com/Chief-Ozif/Tribrid#start-the-service");
-        ADB.put("zh-TW", "https://github.com/Chief-Ozif/Tribrid#start-the-service");
-        ADB.put("en", "https://github.com/Chief-Ozif/Tribrid#start-the-service");
+        ADB.put("zh-CN", "https://github.com/goodstuffstudios/Tribrid#start-the-service");
+        ADB.put("zh-TW", "https://github.com/goodstuffstudios/Tribrid#start-the-service");
+        ADB.put("en", "https://github.com/goodstuffstudios/Tribrid#start-the-service");
 
-        ADB_ANDROID11.put("zh-CN", "https://github.com/Chief-Ozif/Tribrid#start-the-service");
-        ADB_ANDROID11.put("zh-TW", "https://github.com/Chief-Ozif/Tribrid#start-the-service");
-        ADB_ANDROID11.put("en", "https://github.com/Chief-Ozif/Tribrid#start-the-service");
+        ADB_ANDROID11.put("zh-CN", "https://github.com/goodstuffstudios/Tribrid#start-the-service");
+        ADB_ANDROID11.put("zh-TW", "https://github.com/goodstuffstudios/Tribrid#start-the-service");
+        ADB_ANDROID11.put("en", "https://github.com/goodstuffstudios/Tribrid#start-the-service");
 
         APPS.put("zh-CN", "https://shizuku.rikka.app/zh-hans/apps/");
         APPS.put("zh-TW", "https://shizuku.rikka.app/zh-hant/apps/");
@@ -32,9 +32,9 @@ public class Helps {
         DOWNLOAD.put("zh-TW", "https://shizuku.rikka.app/zh-hant/download/");
         DOWNLOAD.put("en", "https://shizuku.rikka.app/download/");
 
-        ADB_PERMISSION.put("zh-CN", "https://github.com/Chief-Ozif/Tribrid#start-the-service");
-        ADB_PERMISSION.put("zh-TW", "https://github.com/Chief-Ozif/Tribrid#start-the-service");
-        ADB_PERMISSION.put("en", "https://github.com/Chief-Ozif/Tribrid#start-the-service");
+        ADB_PERMISSION.put("zh-CN", "https://github.com/goodstuffstudios/Tribrid#start-the-service");
+        ADB_PERMISSION.put("zh-TW", "https://github.com/goodstuffstudios/Tribrid#start-the-service");
+        ADB_PERMISSION.put("en", "https://github.com/goodstuffstudios/Tribrid#start-the-service");
 
         SUI.put("en", "https://github.com/RikkaApps/Sui");
 
