@@ -1,0 +1,58 @@
+# Infinix X627 (Smart 3 Plus), Android 9. Checked 2026-12-24 against the apps on one such phone.
+# From the Universal Android Debloater list, the Infinix list of BloatwareHatao, and the permissions of the apps themselves.
+com.transsnet.store	remove	Palm Store. Pop-up ads, and apps from outside the Play Store.
+net.bat.store	remove	AHA Games. Pop-up ads, and it can use the camera and microphone and install apps.
+com.transsion.plat.appupdate	remove	Updates apps from the Palm Store. It can install and remove apps by itself.
+com.trassion.infinix.xclub	remove	XClub, Infinix's forum app. Full of trackers.
+com.transsion.phoenix	remove	Phoenix browser. Any browser from the Play Store replaces it.
+com.transsion.phonemaster	remove	Phone Master. Ads and trackers. Tribrid clears caches and closes apps instead.
+com.transsion.phonemanager	remove	Background helper of Phone Master.
+com.transsion.statisticalsales	remove	Reports the sale of the phone to the maker.
+com.transsion.chromecustomization	remove	Changes Chrome's start page and reads your advertising ID.
+com.transsion.videocallenhancer	remove	Beauty filter for video calls. It talks to an advertising service.
+com.transsion.agingfunction	remove	Hidden factory test. Its known flaw lets other apps erase the phone.
+com.transsion.overlaysuw	remove	Only used the first time the phone starts.
+com.transsion.magazineservice	remove	Downloads the pictures and stories for the lock screen.
+com.example	remove	Hidden call test left in by the maker.
+com.reallytek.wg	remove	Hidden factory test that can use the camera, microphone and location.
+com.swfp.factory	remove	Hidden factory test for the fingerprint sensor.
+com.westalgo.factorycamera	remove	Hidden factory test for the camera.
+com.mediatek.mtklogger	remove	Chip maker's logging tool. An older version had a security hole.
+com.mediatek.mdmlsample	remove	Modem logging sample left in by the chip maker.
+com.mediatek.ygps	remove	Hidden GPS test.
+com.mediatek.lbs.em2.ui	remove	Hidden location test.
+com.mediatek.atmwifimeta	remove	Hidden Wi-Fi test.
+com.facebook.appmanager	remove	Updates Facebook apps behind the Play Store's back. Facebook itself works without it.
+com.facebook.services	remove	Facebook background helper. Facebook itself works without it.
+com.facebook.system	remove	Installs Facebook apps. Facebook itself works without it.
+com.android.providers.partnerbookmarks	remove	Partner bookmarks for browsers.
+com.google.android.feedback	remove	Sends crash reports to Google.
+com.google.android.videos	remove	Google TV. You can get it again from the Play Store.
+com.google.android.apps.tachyon	remove	Google Meet. You can get it again from the Play Store.
+com.google.android.apps.youtube.music	remove	YouTube Music. You can get it again from the Play Store.
+com.hoffnung	keep	Remote settings of the maker. Removing it is reported to leave phones restarting for ever.
+com.sh.smart.caller	keep	The Phone app. Without it you can't make or answer calls until another one is set up.
+com.transsion.XOSLauncher	keep	The home screen.
+com.transsion	keep	Part of Infinix's system. It may be needed to unlock the screen.
+com.infinix	keep	Part of Infinix's system, used by the home screen.
+com.transsion.microintelligence	keep	Swiping to go back or home stops working without it.
+com.transsion.keyguardgesture	keep	Gestures on the lock screen.
+com.transsion.policycenter	keep	Not documented anywhere. By its name it hands out system rules.
+com.transsion.batterylab	keep	The battery section in Settings.
+com.transsion.powercenter	keep	Power saving.
+com.transsion.systemupdate	keep	System updates.
+com.transsion.camera	keep	The camera.
+com.transsion.faceid	keep	Face unlock.
+com.transsion.applock	keep	Locks apps. Apps you locked could stay locked.
+com.xui.xhide	keep	Hides files. Open it first and take out anything you hid, or you may lose it.
+com.transsion.datatransfer	keep	Infinix's backup. Backups made with it need it to be restored.
+com.mediatek.ims	keep	Calls over 4G.
+com.mediatek.wfo.impl	keep	Switches calls between Wi-Fi and 4G.
+com.mediatek.omacp	keep	Receives internet and MMS settings from your network.
+com.mediatek.callrecorder	keep	Call recording.
+com.google.android.webview	keep	Stands in for Chrome to show web pages inside other apps, if Chrome is off.
+com.android.chrome	keep	On Android 9 it also shows the web pages inside other apps.
+com.google.android.setupwizard	keep	Removing it is reported to break Google account sync.
+com.google.android.gms	keep	Google Play services. Most apps, notifications and sign-ins need it.
+com.google.android.gsf	keep	Google sign-in and the Play Store need it.
+com.android.vending	keep	The Play Store.

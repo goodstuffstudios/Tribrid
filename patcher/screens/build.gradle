@@ -1,0 +1,12 @@
+// The "Allow screenshots" module, embedded in patched apps
+plugins { id "com.android.application" }
+android {
+    namespace = "app.tribrid.screens"
+    defaultConfig { minSdk = 28; versionCode = 1; versionName = "1.0" }
+    signingConfigs { sign {} }
+    buildTypes { release { signingConfig = signingConfigs.sign } }
+    lint { checkReleaseBuilds = false }
+    dependenciesInfo { includeInApk = false }
+}
+dependencies { compileOnly files("libs/xposed-api-82.jar") }
+apply from: rootProject.file("signing.gradle")

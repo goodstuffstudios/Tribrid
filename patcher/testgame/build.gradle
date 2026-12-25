@@ -1,0 +1,13 @@
+// A tiny offline "game" for testing the Game tools module. Never shipped with Tribrid.
+plugins { id "com.android.application" }
+android {
+    namespace = "app.tribrid.testgame"
+    defaultConfig { minSdk = 28; versionCode = 1; versionName = "1.0" }
+    signingConfigs { sign {} }
+    buildTypes { release { signingConfig = signingConfigs.sign } }
+    // The tools are also built in, to test them where apps can't be patched: start with --ez direct true
+    sourceSets.main.java.srcDir "../games/src/main/java"
+    lint { checkReleaseBuilds = false }
+}
+dependencies { compileOnly files("../games/libs/xposed-api-82.jar") }
+apply from: rootProject.file("signing.gradle")

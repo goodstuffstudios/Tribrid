@@ -1,0 +1,7 @@
+// Compiled to one dex file, which the patcher puts into every app it patches
+plugins { id "com.android.application" }
+android {
+    namespace = "app.tribrid.starter"
+    defaultConfig { minSdk = 28 }
+    lint { checkReleaseBuilds = false }
+}

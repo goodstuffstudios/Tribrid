@@ -1,0 +1,53 @@
+# Samsung Galaxy A14 5G, Android 15. Checked 2026-12-24 against the apps on one such phone.
+# From the Universal Android Debloater list and the Samsung lists by Willie169, Achno, khlam, matthieu-pierson and hakerdefo. Left out where they disagree or the gain is small.
+com.aura.oobe.samsung.gl	remove	AppCloud, by an advertising company. Suggests and installs apps you didn't ask for.
+com.facebook.appmanager	remove	Updates Facebook apps behind the Play Store's back. Facebook itself works without it.
+com.facebook.services	remove	Facebook background helper. Facebook itself works without it.
+com.facebook.system	remove	Installs Facebook apps. Facebook itself works without it.
+com.samsung.android.mapsagent	remove	Suggests and installs apps from Samsung and its partners.
+com.samsung.android.app.spage	remove	Samsung Free, the news and offers page beside the home screen.
+com.samsung.android.rubin.app	remove	Customization Service. Watches how you use the phone, for suggestions and ads.
+com.samsung.android.dqagent	remove	Collects data about the phone's quality for Samsung.
+com.samsung.android.networkdiagnostic	remove	Reports about network quality.
+com.samsung.android.dsms	remove	Collects security logs for Samsung.
+com.sec.android.CcInfo	remove	Usage reports.
+com.sec.android.iaft	remove	Error collecting for Samsung's engineers.
+com.sec.bcservice	remove	Hidden test tool that can record network traffic.
+com.sec.imslogger	remove	Call and message logging for engineers.
+com.sec.modem.settings	remove	Hidden modem logging.
+com.sec.epdgtestapp	remove	Hidden test app for Wi-Fi calling. Wi-Fi calling itself doesn't use it.
+com.mediatek.mdmlsample	remove	Modem logging sample left in by the chip maker.
+com.sec.android.app.chromecustomizations	remove	Puts Samsung's links on Chrome's start page.
+com.android.providers.partnerbookmarks	remove	Partner bookmarks for browsers.
+com.samsung.android.beaconmanager	remove	Looks for SmartThings devices nearby. Only for Samsung smart home gear.
+com.samsung.android.easysetup	remove	Pop-ups for Samsung devices nearby.
+com.samsung.android.sdm.config	remove	For Samsung desk phones in offices.
+com.samsung.android.sdk.handwriting	remove	For the S Pen, which this phone doesn't have.
+com.samsung.android.stickercenter	remove	Downloads stickers for the camera and keyboard.
+com.samsung.safetyinformation	remove	A page of safety warnings.
+com.google.android.feedback	remove	Sends crash reports to Google.
+com.google.android.apps.bard	remove	Gemini. You can get it again from the Play Store.
+com.google.android.apps.tachyon	remove	Google Meet. You can get it again from the Play Store.
+com.microsoft.skydrive	remove	OneDrive. Check first that Gallery isn't saving your photos there. You can get it again from the Play Store.
+com.samsung.android.fmm	keep	Finds, locks or erases the phone if you lose it.
+com.samsung.android.kgclient	keep	Knox Guard, used for phones on payment plans. Removing it locks the phone until a factory reset.
+com.silead.fingerprint	keep	May belong to the fingerprint sensor in the side button. Nobody has confirmed that this phone works without it.
+com.sec.android.smartfpsadjuster	keep	Adjusts the screen's refresh rate and heat. Game boost works alongside it.
+com.sec.android.app.soundalive	keep	Dolby Atmos and the equalizer.
+com.samsung.android.scpm	keep	Without it, the sound settings are reported to crash.
+com.wsomacp	keep	Receives internet and MMS settings from your network.
+com.mediatek.gbaservice	keep	Used by the MediaTek chip's network services. It may affect calls over 4G.
+com.sec.android.diagmonagent	keep	Sends diagnostic data, but without it the phone is reported to overheat, trying to start it over and over. Switch off Send diagnostic data in Settings instead.
+com.samsung.android.provider.filterprovider	keep	The camera crashes without it.
+com.samsung.cmh	keep	The gallery needs it.
+com.sec.android.gallery3d	keep	The camera uses it to show your photos.
+com.sec.android.app.myfiles	keep	Other apps use it for choosing files.
+com.samsung.android.app.dressroom	keep	Needed to choose a wallpaper.
+com.samsung.android.app.contacts	keep	The phone app shows your contacts through it.
+com.samsung.android.lool	keep	Battery and device care, including sleeping apps.
+com.samsung.android.app.smartcapture	keep	The screenshot tools.
+com.google.android.setupwizard	keep	Removing it is reported to break parts of the system.
+com.google.android.webview	keep	Shows web pages inside other apps. Many crash without it.
+com.google.android.gms	keep	Google Play services. Most apps, notifications and sign-ins need it.
+com.android.vending	keep	The Play Store.
+com.google.android.gsf	keep	Google sign-in and the Play Store need it.

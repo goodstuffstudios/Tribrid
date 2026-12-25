@@ -1,0 +1,16 @@
+.gradle
+.kotlin
+.idea
+*.iml
+.DS_Store
+build/
+/out
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+signing.properties
+*.jks
+*.keystore
+*.bks
+*.p12

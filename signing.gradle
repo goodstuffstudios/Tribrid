@@ -1,0 +1,26 @@
+// The release key lives outside the project so it can't be shared with the source by accident.
+// A signing.properties in the project root takes precedence. KEYSTORE_FILE is relative to that file.
+def ksFile = [rootProject.file("signing.properties"),
+              new File(System.getProperty("user.home"), ".tribrid-signing/signing.properties")].find { it.canRead() }
+def sign = android.signingConfigs.sign
+if (ksFile != null) {
+    def props = new Properties()
+    ksFile.withInputStream { props.load(it) }
+
+    def store = new File(props["KEYSTORE_FILE"])
+    sign.storeFile = store.absolute ? store : new File(ksFile.parentFile, store.path)
+    sign.storePassword = props["KEYSTORE_PASSWORD"]
+    sign.keyAlias = props["KEYSTORE_ALIAS"]
+    sign.keyPassword = props["KEYSTORE_ALIAS_PASSWORD"]
+} else {
+    def debug = android.signingConfigs.debug
+    sign.storeFile = debug.storeFile
+    sign.storePassword = debug.storePassword
+    sign.keyAlias = debug.keyAlias
+    sign.keyPassword = debug.keyPassword
+    // Phones refuse updates signed with another key, so never ship a release with the debug one
+    gradle.taskGraph.whenReady { graph ->
+        if (graph.hasTask("${project.path}:packageRelease"))
+            throw new GradleException("Release key not found. See Build in README.md.")
+    }
+}

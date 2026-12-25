@@ -1,0 +1,6 @@
+// Compile-time stand-ins for hidden framework classes. Never packaged; the phone provides the real ones.
+apply plugin: 'com.android.library'
+
+android {
+    namespace = "moe.shizuku.manager.hiddenstub"
+}

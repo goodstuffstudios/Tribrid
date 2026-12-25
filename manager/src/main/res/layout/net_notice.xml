@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:background="@color/tribrid_ink" android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+        <ImageView android:layout_width="16dp" android:layout_height="16dp" android:layout_marginStart="0dp" android:contentDescription="Download" android:src="@drawable/ic_net_down" />
+        <TextView android:id="@+id/net_down" android:layout_width="wrap_content" android:layout_height="wrap_content" android:ellipsize="end"
+            android:includeFontPadding="false" android:maxLines="1" android:textColor="#E3ECEE" android:textSize="15sp" android:textStyle="bold" />
+        <ImageView android:layout_width="16dp" android:layout_height="16dp" android:layout_marginStart="8dp" android:contentDescription="Upload" android:src="@drawable/ic_net_up" />
+        <TextView android:id="@+id/net_up" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:ellipsize="end"
+            android:includeFontPadding="false" android:maxLines="1" android:textColor="#E3ECEE" android:textSize="15sp" android:textStyle="bold" />
+        <TextView android:id="@+id/net_link" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp"
+            android:includeFontPadding="false" android:maxLines="1" android:textColor="#5CC8C0" android:textSize="14sp" android:textStyle="bold" />
+    </LinearLayout>
+    <TextView android:id="@+id/net_use" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+        android:ellipsize="end" android:includeFontPadding="false" android:maxLines="1" android:textColor="#A3B6BC" android:textSize="13sp" />
+    <ProgressBar android:id="@+id/net_bar" style="@android:style/Widget.Material.ProgressBar.Horizontal" android:layout_width="match_parent" android:layout_height="4dp"
+        android:layout_marginTop="4dp" android:progressBackgroundTint="#5C7A85" android:progressTint="#F2B544" />
+    <ProgressBar android:id="@+id/net_bar_over" style="@android:style/Widget.Material.ProgressBar.Horizontal" android:visibility="gone" android:layout_width="match_parent" android:layout_height="4dp"
+        android:layout_marginTop="4dp" android:progressBackgroundTint="#5C7A85" android:progressTint="#FF8F7A" />
+    <TextView android:id="@+id/net_more" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp"
+        android:includeFontPadding="false" android:maxLines="3" android:textColor="#A3B6BC" android:textSize="13sp" android:visibility="gone" />
+</LinearLayout>

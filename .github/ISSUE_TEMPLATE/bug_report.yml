@@ -1,0 +1,35 @@
+name: Something doesn't work
+description: Report a problem with Tribrid
+labels: bug
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Include the steps to make it happen again. Remove passwords and private details from screenshots.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Tribrid version
+      placeholder: "3.0"
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+    validations:
+      required: true
+  - type: dropdown
+    id: start
+    attributes:
+      label: How do you start the service?
+      options:
+        - Wireless debugging
+        - A computer
+        - Root
+        - It doesn't start
+    validations:
+      required: true
