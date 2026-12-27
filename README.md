@@ -110,16 +110,16 @@ Tribrid is not made, checked or supported by any of them. Please report problems
 <div align="center">
   <table>
     <tr>
-      <td><img src="docs/Tribrid%20(1).png" width="220" alt="Tribrid Screen 1" /></td>
-      <td><img src="docs/Tribrid%20(2).png" width="220" alt="Tribrid Screen 2" /></td>
-      <td><img src="docs/Tribrid%20(3).png" width="220" alt="Tribrid Screen 3" /></td>
-      <td><img src="docs/Tribrid%20(4).png" width="220" alt="Tribrid Screen 4" /></td>
+      <td><img src="docs/Tribrid%20(1).jpg" width="220" alt="Tribrid Screen 1" /></td>
+      <td><img src="docs/Tribrid%20(2).jpg" width="220" alt="Tribrid Screen 2" /></td>
+      <td><img src="docs/Tribrid%20(3).jpg" width="220" alt="Tribrid Screen 3" /></td>
+      <td><img src="docs/Tribrid%20(4).jpg" width="220" alt="Tribrid Screen 4" /></td>
     </tr>
     <tr>
-      <td><img src="docs/Tribrid%20(5).png" width="220" alt="Tribrid Screen 5" /></td>
-      <td><img src="docs/Tribrid%20(6).png" width="220" alt="Tribrid Screen 6" /></td>
-      <td><img src="docs/Tribrid%20(7).png" width="220" alt="Tribrid Screen 7" /></td>
-      <td><img src="docs/Tribrid%20(8).png" width="220" alt="Tribrid Screen 8" /></td>
+      <td><img src="docs/Tribrid%20(5).jpg" width="220" alt="Tribrid Screen 5" /></td>
+      <td><img src="docs/Tribrid%20(6).jpg" width="220" alt="Tribrid Screen 6" /></td>
+      <td><img src="docs/Tribrid%20(7).jpg" width="220" alt="Tribrid Screen 7" /></td>
+      <td><img src="docs/Tribrid%20(8).jpg" width="220" alt="Tribrid Screen 8" /></td>
     </tr>
   </table>
 </div>
