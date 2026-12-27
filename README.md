@@ -106,3 +106,20 @@ Tribrid as a whole is under the [GNU GPL v3](LICENSE). It contains, with thanks:
 - The app list of the [Universal Android Debloater](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation), GPL-3.0
 
 Tribrid is not made, checked or supported by any of them. Please report problems here, not to them.
+
+<div align="center">
+  <table>
+    <tr>
+      <td><img src="docs/Tribrid%20(1).png" width="220" alt="Tribrid Screen 1" /></td>
+      <td><img src="docs/Tribrid%20(2).png" width="220" alt="Tribrid Screen 2" /></td>
+      <td><img src="docs/Tribrid%20(3).png" width="220" alt="Tribrid Screen 3" /></td>
+      <td><img src="docs/Tribrid%20(4).png" width="220" alt="Tribrid Screen 4" /></td>
+    </tr>
+    <tr>
+      <td><img src="docs/Tribrid%20(5).png" width="220" alt="Tribrid Screen 5" /></td>
+      <td><img src="docs/Tribrid%20(6).png" width="220" alt="Tribrid Screen 6" /></td>
+      <td><img src="docs/Tribrid%20(7).png" width="220" alt="Tribrid Screen 7" /></td>
+      <td><img src="docs/Tribrid%20(8).png" width="220" alt="Tribrid Screen 8" /></td>
+    </tr>
+  </table>
+</div>
