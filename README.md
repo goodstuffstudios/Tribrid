@@ -1,3 +1,11 @@
+<img width="1080" height="2345" alt="Tribrid (8)" src="https://github.com/user-attachments/assets/53ea7f72-bf4b-4ff4-8fa8-92b33e0e75b0" />
+<img width="1080" height="2340" alt="Tribrid (7)" src="https://github.com/user-attachments/assets/6f3c43ee-c69d-45db-9414-4201b3012f3a" />
+<img width="1080" height="937" alt="Tribrid (6)" src="https://github.com/user-attachments/assets/c4f470f2-9fd8-4d0e-9a18-dbfaf306ce22" />
+<img width="1080" height="2297" alt="Tribrid (5)" src="https://github.com/user-attachments/assets/cdf0fcfd-1a4e-415f-a6c2-957526e1b032" />
+<img width="1080" height="2129" alt="Tribrid (4)" src="https://github.com/user-attachments/assets/7510dea9-f591-451e-b3b3-a2bc7089d82e" />
+<img width="1080" height="2345" alt="Tribrid (3)" src="https://github.com/user-attachments/assets/3adb93c6-1328-4dc3-aa34-4c88aa5f10e3" />
+<img width="1080" height="2337" alt="Tribrid (2)" src="https://github.com/user-attachments/assets/10637412-a787-470b-bdee-bd9231579491" />
+<img width="1080" height="2334" alt="Tribrid (1)" src="https://github.com/user-attachments/assets/70e1458f-b0e9-47fc-99c5-7a615bd4281a" />
 <div align="center">
 
 <img src="docs/icon.png" width="112" alt="Tribrid icon">
